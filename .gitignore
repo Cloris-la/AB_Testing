@@ -1,0 +1,110 @@
+# ==================== #
+#  虚拟环境文件         #
+# ==================== #
+# 忽略整个虚拟环境目录
+venv/
+.venv/
+
+# 虚拟环境相关文件
+pyvenv.cfg
+Scripts/
+Lib/
+Include/
+share/
+
+# ==================== #
+#  系统文件             #
+# ==================== #
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# ==================== #
+#  Python 文件          #
+# ==================== #
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 安装包和构建文件
+build/
+dist/
+*.egg-info/
+
+# 单元测试和覆盖率报告
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==================== #
+#  数据和缓存文件       #
+# ==================== #
+# 忽略 plots 文件夹下的所有图片文件
+plots/*.png
+plots/*.jpg
+plots/*.jpeg
+plots/*.gif
+plots/*.pdf
+
+# 但保留 plots 空文件夹结构
+!plots/
+!plots/.gitkeep
+
+# 数据文件（通常很大）
+*.csv
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# ==================== #
+#  编辑器文件           #
+# ==================== #
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ==================== #
+#  日志和临时文件       #
+# ==================== #
+*.log
+*.tmp
+*.temp
+
+# ==================== #
+#  敏感信息             #
+# ==================== #
+# 环境变量文件（绝对不能提交！）
+.env
+.env.local
+.secrets
+
+# 密钥文件
+*.key
+*.pem
+*.cert
+
+# ==================== #
+#  其他                #
+# ==================== #
+# 压缩文件
+*.zip
+*.tar.gz
+*.7z
+
+# 操作系统临时文件
+*.swp
+*.swo
+*~
